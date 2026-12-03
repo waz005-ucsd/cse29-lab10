@@ -15,3 +15,10 @@ This is my first GitHub Pages website.
 ## My Favorite Programming Language
 
 ![Python Logo](https://www.python.org/static/community_logos/python-logo.png)
+
+## Fun Fact
+
+<details>
+  <summary>Click here to see my favorite CSE29 topic!</summary>
+  <p>Memory management and GDB debugging.</p>
+</details>
